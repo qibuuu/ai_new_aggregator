@@ -1,0 +1,6 @@
+# Bỏ qua thư mục môi trường ảo của Python (rất nặng)
+backend/venv/
+__pycache__/
+
+# Bỏ qua file chứa mật khẩu Database và API Key (rất nhạy cảm)
+backend/.env
